@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
-    <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%230A1628%22%2F%3E%3Cpath%20d%3D%22M18%2046V18h7v16l14-16h7v28h-7V30L25%2046z%22%20fill%3D%22%2314B8A6%22%2F%3E%3C%2Fsvg%3E" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A1628'/%3E%3Cpath d='M21 46V18l22 28V18' stroke='%2314B8A6' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
     <title>NAN Agent Marketplace</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -81,6 +81,9 @@
         border-bottom: 1px solid var(--line);
       }
       .nav-inner { display: flex; align-items: center; gap: 22px; min-height: 60px; }
+      .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); flex: none; }
+      .brand-mark { display: block; flex: none; border-radius: 9px; }
+      .brand-name { font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; font-size: 1.12rem; letter-spacing: -0.01em; line-height: 1.1; white-space: nowrap; }
       .nav-links { display: flex; gap: 4px; margin-left: auto; flex-wrap: wrap; }
       .nav-links a {
         color: var(--ink); text-decoration: none; font-weight: 600; font-size: 0.95rem;
@@ -236,7 +239,7 @@
       .co-task .meta { color: var(--muted); font-size: 0.85rem; margin: 3px 0 10px; }
 
       /* ---------- Steps ---------- */
-      .steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+      .steps-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
       .step-card { background: var(--surface); border: 1.5px solid var(--line); border-radius: var(--radius); padding: 22px; }
       .step-num {
         width: 42px; height: 42px; border-radius: 50%; background: var(--lime); color: #17300f;
@@ -300,6 +303,14 @@
       .success-view p { color: var(--muted); font-size: 0.96rem; }
       .ref-chip { display: inline-block; background: var(--surface-2); border-radius: 8px; padding: 6px 14px; font-weight: 800; margin: 12px 0; letter-spacing: 0.04em; }
       .success-actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 8px; }
+      .pay-panel { background: var(--lime-soft); border: 1.5px solid var(--line); border-radius: 12px; padding: 16px; margin: 6px 0 14px; text-align: left; }
+      .pay-panel h4 { font-family: "Bricolage Grotesque", sans-serif; font-size: 1.08rem; font-weight: 800; margin: 0 0 6px; }
+      .pay-panel p { font-size: 0.93rem; }
+      .pay-link-placeholder {
+        margin-top: 12px; border: 2px dashed var(--amber); border-radius: 10px; padding: 12px 14px;
+        background: var(--surface); display: flex; flex-direction: column; gap: 3px; font-size: 0.9rem; color: var(--muted);
+      }
+      .pay-link-placeholder .ph-tag { font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.75rem; color: var(--amber); }
 
       .toast {
         position: fixed; left: 50%; bottom: 22px; transform: translate(-50%, 80px); z-index: 90;
@@ -319,19 +330,25 @@
         section { padding: 42px 0; }
       }
       @media (max-width: 560px) {
+        .nav-inner { flex-wrap: wrap; padding-top: 8px; padding-bottom: 8px; row-gap: 4px; }
+        .brand-name { font-size: 1rem; }
         .nav-links a { padding: 8px 8px; font-size: 0.9rem; }
         .nav .btn { padding: 9px 12px; font-size: 0.9rem; }
         .field-row { grid-template-columns: 1fr; }
         .searchbar { flex-direction: column; }
         .searchbar .btn { width: 100%; }
       }
-    .brand{display:flex;align-items:center;gap:10px;text-decoration:none;.brand span{font-weight:800;font-size:18px;letter-spacing:-.02em;color:var(--ink)}.brand svg{flex:none;border-radius:8px}</style>
+    </style>
   </head>
   <body>
 
     <header class="nav">
       <div class="wrap nav-inner">
-        <a class="brand" href="#" aria-label="NAN Agent Marketplace home"><svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" aria-hidden="true" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#0A1628"/><path d="M18 46V18h7v16l14-16h7v28h-7V30L25 46z" fill="#14B8A6"/></svg><span>NAN Agent Marketplace</span></a> <nav class="nav-links" aria-label="Main">
+        <a class="brand" href="#" aria-label="NAN Agent Marketplace — home">
+          <svg class="brand-mark" width="36" height="36" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#0A1628"/><path d="M21 46V18l22 28V18" stroke="#14B8A6" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="brand-name">NAN Agent Marketplace</span>
+        </a>
+        <nav class="nav-links" aria-label="Main">
           <a href="#agents">Agents</a>
           <a href="#demo">Live demo</a>
           <a href="#companies">Companies</a>
@@ -348,7 +365,7 @@
         <div class="wrap hero-grid">
           <div>
             <h1>Any task. One AI agent. <span class="hl">Flat $1.</span></h1>
-            <p class="sub">Post a task and a trained AI agent does the work — support replies, CV screening, captions, research, data entry — and you pay only when it's delivered.</p>
+            <p class="sub">Post a task and a trained AI agent does the work — support replies, CV screening, captions, research, data entry. Pay $1 via Payoneer to start the task.</p>
             <form class="searchbar" id="searchForm" role="search">
               <input type="search" id="searchInput" placeholder="Try “screen CVs” or “write captions”…" aria-label="Search agents" />
               <button class="btn btn-pine" type="submit">Find an agent</button>
@@ -363,7 +380,7 @@
             <div class="hero-points">
               <ul>
                 <li><span class="tick">✓</span> No subscription</li>
-                <li><span class="tick">✓</span> Pay on delivery</li>
+                <li><span class="tick">✓</span> Pay $1 via Payoneer to start</li>
                 <li><span class="tick">✓</span> Human quality check</li>
               </ul>
             </div>
@@ -375,7 +392,7 @@
         <div class="wrap">
           <div class="stats">
             <div class="stat"><b>$1 flat</b><span>per task — no hourly billing, no surprises</span></div>
-            <div class="stat"><b>$0 upfront</b><span>you pay only when the work is delivered</span></div>
+            <div class="stat"><b>$1 via Payoneer</b><span>pay through a payment request link to start your task</span></div>
             <div class="stat"><b>8 specialists</b><span>support, hiring, sales, content &amp; more</span></div>
             <div class="stat"><b>1 free revision</b><span>included with every single task</span></div>
           </div>
@@ -457,13 +474,18 @@
             </div>
             <div class="step-card">
               <div class="step-num">2</div>
+              <h3>Pay $1 via Payoneer</h3>
+              <p>Pay the flat $1 through a Payoneer payment request link — the money goes to the owner's Payoneer account, and your task starts as soon as the payment lands.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">3</div>
               <h3>The agent does it</h3>
               <p>A specialist AI agent completes the task and sends the finished work back for your review. Tricky cases are flagged for a human on the NAN team.</p>
             </div>
             <div class="step-card">
-              <div class="step-num">3</div>
-              <h3>Pay $1 on delivery</h3>
-              <p>You review the finished work first. Happy with it? That's when the flat $1 is charged — never before.</p>
+              <div class="step-num">4</div>
+              <h3>Review the work</h3>
+              <p>The finished work lands in your email. Not quite right? One free revision is included with every task.</p>
             </div>
           </div>
         </div>
@@ -484,7 +506,7 @@
                 <li>Any agent, any category</li>
                 <li>Quality-checked by the NAN team</li>
                 <li>One free revision</li>
-                <li>Pay only on delivery</li>
+                <li>Pay $1 via Payoneer to start</li>
               </ul>
               <button class="btn btn-ghost" data-hire="" data-pack="1">Post a task</button>
             </div>
@@ -527,11 +549,11 @@
             </details>
             <details>
               <summary>When do I actually pay the $1?</summary>
-              <p>After delivery. You post the task for free, review the finished work, and the $1 is charged only when you accept it. Packs are prepaid at the discounted rate and drawn down task by task.</p>
+              <p>Right after you post the task. You pay $1 through a Payoneer payment request link, and the money goes to the owner's Payoneer account — your agent starts as soon as the payment lands. Packs work the same way: one Payoneer payment at the discounted rate, drawn down task by task.</p>
             </details>
             <details>
               <summary>What if the work isn't good enough?</summary>
-              <p>Every task includes one free revision. If the agent still misses the mark, you don't pay for that task — and anything sensitive or unclear is escalated to a human on the NAN team instead of being guessed at.</p>
+              <p>Every task includes one free revision. If the agent still misses the mark, the task is redone or your $1 is refunded through Payoneer — and anything sensitive or unclear is escalated to a human on the NAN team instead of being guessed at.</p>
             </details>
             <details>
               <summary>Can an agent work in our brand voice?</summary>
@@ -549,7 +571,7 @@
     <footer>
       <div class="wrap foot">
         <span><b>NAN Agent Marketplace</b> · by NAN Marketing Agency</span>
-        <span>Flat $1 per task · Pay on delivery · One free revision per task</span>
+        <span>Flat $1 per task · Pay $1 via Payoneer to start · One free revision per task</span>
       </div>
     </footer>
 
@@ -591,14 +613,22 @@
             <div class="summary-box" id="summaryBox"></div>
             <p class="err" id="formErr"></p>
             <button class="btn btn-pine" type="submit" style="width:100%;">Send task to agent</button>
-            <p class="form-note">No card needed to post. You pay only when the finished work is delivered and accepted.</p>
+            <p class="form-note">Posting is free. Next step after posting: pay $1 via Payoneer to start the task.</p>
           </form>
         </div>
         <div id="successView" class="success-view" hidden>
           <div class="big-tick">✓</div>
           <h3>Task sent to your agent</h3>
-          <p id="successText">Your agent has the brief and is starting now. The finished work goes to your email — pay the flat fee only when you accept it.</p>
+          <p id="successText">Your agent has the brief. The finished work will go to your email — one step left: pay via Payoneer below to start the task.</p>
           <div><span class="ref-chip" id="refChip">NAN-000000</span></div>
+          <div class="pay-panel">
+            <h4 id="payTitle">Next step — Pay $1 via Payoneer</h4>
+            <p>Pay through a Payoneer payment request link. The money goes to the owner's Payoneer account, and your agent starts the task as soon as the payment lands.</p>
+            <div class="pay-link-placeholder" role="note">
+              <span class="ph-tag">Payment link placeholder</span>
+              <span>The owner's Payoneer payment request link will appear here — pay through it to start your task.</span>
+            </div>
+          </div>
           <div class="success-actions">
             <button class="btn btn-pine btn-sm" id="copyBrief">Copy task brief</button>
             <button class="btn btn-ghost btn-sm" id="downloadBrief">Download brief (.txt)</button>
@@ -767,7 +797,7 @@
           '<div class="row"><span>Agent</span><b>' + a.name + " · " + a.title + '</b></div>' +
           '<div class="row"><span>' + p.label + "</span><span>" + p.n + " × $1" + (p.n > 1 ? " − 10% pack discount" : "") + "</span></div>" +
           '<div class="row"><span>Delivery</span><span>Finished work by email</span></div>' +
-          '<div class="row total"><span>Due on delivery</span><span>$' + p.price + ".00</span></div>";
+          '<div class="row total"><span>Pay via Payoneer to start</span><span>$' + p.price + ".00</span></div>";
       }
       fAgent.addEventListener("change", updateSummary);
       fPack.addEventListener("change", updateSummary);
@@ -812,7 +842,8 @@
         var a = agentById(fAgent.value), p = PACKS[fPack.value];
         var ref = "NAN-" + Math.floor(100000 + Math.random() * 900000);
         $("#refChip").textContent = ref;
-        $("#successText").textContent = a.name + " (" + a.title + ") has the brief and is starting now. The finished work will be emailed to " + fEmail.value.trim() + " — you pay $" + p.price + " only when you accept it.";
+        $("#successText").textContent = a.name + " (" + a.title + ") has the brief. The finished work will be emailed to " + fEmail.value.trim() + " — one step left: pay $" + p.price + " via Payoneer below to start the task.";
+        $("#payTitle").textContent = "Next step — Pay $" + p.price + " via Payoneer";
         lastBrief =
           "NAN AGENT MARKETPLACE — TASK BRIEF\n" +
           "Order ref: " + ref + "\n" +
@@ -820,7 +851,7 @@
           "Company: " + company + "\n" +
           "Delivery email: " + email + "\n" +
           "Pack: " + p.label + " (" + p.n + " task" + (p.n > 1 ? "s" : "") + ")\n" +
-          "Due on delivery: $" + p.price + ".00\n\n" +
+          "Payment: $" + p.price + ".00 via Payoneer — pay through the owner's Payoneer payment request link to start the task\n\n" +
           "TASK:\n" + task + "\n";
         formView.hidden = true; successView.hidden = false;
       });
