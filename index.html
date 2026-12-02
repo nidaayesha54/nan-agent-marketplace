@@ -371,6 +371,10 @@
       .success-view p { color: var(--muted); font-size: 0.96rem; }
       .ref-chip { display: inline-block; background: var(--surface-2); border-radius: 8px; padding: 6px 14px; font-weight: 800; margin: 12px 0; letter-spacing: 0.04em; }
       .success-actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 8px; }
+      .send-panel { background: var(--surface-2); border: 1.5px solid var(--teal-deep); border-radius: 12px; padding: 16px; margin: 6px 0 14px; text-align: left; }
+      .send-panel h4 { font-family: "Bricolage Grotesque", sans-serif; font-size: 1.08rem; font-weight: 800; margin: 0 0 6px; }
+      .send-panel p { font-size: 0.93rem; color: var(--muted); margin-bottom: 12px; }
+      .send-panel .btn { width: 100%; }
       .pay-panel { background: var(--lime-soft); border: 1.5px solid var(--line); border-radius: 12px; padding: 16px; margin: 6px 0 14px; text-align: left; }
       .pay-panel h4 { font-family: "Bricolage Grotesque", sans-serif; font-size: 1.08rem; font-weight: 800; margin: 0 0 6px; }
       .pay-panel p { font-size: 0.93rem; }
@@ -687,8 +691,13 @@
         <div id="successView" class="success-view" hidden>
           <div class="big-tick">✓</div>
           <h3>Task sent to your agent</h3>
-          <p id="successText">Your agent has the brief. The finished work will go to your email — one step left: pay via Payoneer below to start the task.</p>
+          <p id="successText">Your brief is ready. Send it to the NAN agent below, then pay via Payoneer to start the task — the finished work will go to your email.</p>
           <div><span class="ref-chip" id="refChip">NAN-000000</span></div>
+          <div class="send-panel">
+            <h4>Send your order to the NAN agent</h4>
+            <p>From here, the NAN agent handles the whole task for you — it does the work and replies to you by email with the finished result. You don't need to do anything else: just send the order below.</p>
+            <a class="btn btn-pine" id="sendOrderBtn" href="mailto:nidahina99@gmail.com">Send order to NAN agent</a>
+          </div>
           <div class="pay-panel">
             <h4 id="payTitle">Next step — Pay $1 via Payoneer</h4>
             <p>Pay through a Payoneer payment request link. The money goes to the owner's Payoneer account, and your agent starts the task as soon as the payment lands.</p>
@@ -921,7 +930,7 @@
         var a = agentById(fAgent.value), p = PACKS[fPack.value];
         var ref = "NAN-" + Math.floor(100000 + Math.random() * 900000);
         $("#refChip").textContent = ref;
-        $("#successText").textContent = a.name + " (" + a.title + ") has the brief. The finished work will be emailed to " + fEmail.value.trim() + " — one step left: pay $" + p.price + " via Payoneer below to start the task.";
+        $("#successText").textContent = "Your brief for " + a.name + " (" + a.title + ") is ready. Send it to the NAN agent below, then pay $" + p.price + " via Payoneer to start the task — the finished work will be emailed to " + fEmail.value.trim() + ".";
         $("#payTitle").textContent = "Next step — Pay $" + p.price + " via Payoneer";
         lastBrief =
           "NAN AGENT MARKETPLACE — TASK BRIEF\n" +
@@ -932,6 +941,10 @@
           "Pack: " + p.label + " (" + p.n + " task" + (p.n > 1 ? "s" : "") + ")\n" +
           "Payment: $" + p.price + ".00 via Payoneer — pay through the owner's Payoneer payment request link to start the task\n\n" +
           "TASK:\n" + task + "\n";
+        $("#sendOrderBtn").href =
+          "mailto:nidahina99@gmail.com" +
+          "?subject=" + encodeURIComponent("NAN Marketplace order — " + a.title) +
+          "&body=" + encodeURIComponent(lastBrief);
         formView.hidden = true; successView.hidden = false;
       });
       $("#copyBrief").addEventListener("click", function () {
