@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nidaayesha54.github.io/nan-agent-marketplace/sitemap.xml
