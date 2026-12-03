@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A1628'/%3E%3Cpath d='M21 46V18l22 28V18' stroke='%2314B8A6' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
-    <meta name="description" content="Hire any agent for your business — any task, one AI agent. Customer support, hiring, sales, voice receptionist. Try a $1 task or book a free demo. NAN Agents." />
+    <meta name="description" content="Hire an AI agent for your business — AI agents for business, AI customer service agent, sales & hiring. Any task, one AI agent. Try a $1 task." />
     <title>Hire Any Agents for Your Business | NAN Agents — Any Task, One AI Agent</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -237,6 +237,7 @@
         content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px;
         background: linear-gradient(90deg, var(--accent, var(--teal)), color-mix(in srgb, var(--accent, var(--teal)) 45%, #fff));
       }
+      .agent-img { display: block; width: calc(100% + 40px); height: 150px; object-fit: cover; margin: -20px -20px 2px; }
       .agent-top { display: flex; gap: 12px; align-items: center; }
       .agent-ico {
         width: 52px; height: 52px; flex: none; border-radius: 12px; display: grid; place-items: center;
@@ -493,7 +494,7 @@
         <div class="wrap hero-grid">
           <div>
             <h1>Any task. One AI agent. <span class="hl">Flat $1.</span></h1>
-            <p class="sub">Post a task and a trained AI agent does the work — support replies, CV screening, captions, research, data entry. Pay $1 via Payoneer to start the task.</p>
+            <p class="sub">Post a task and a trained AI agent does the work — an AI customer service agent, sales agent, CV screening, captions, research, data entry. Pay $1 via Payoneer to start the task.</p>
             <form class="searchbar" id="searchForm" role="search">
               <input type="search" id="searchInput" placeholder="Try “screen CVs” or “write captions”…" aria-label="Search agents" />
               <button class="btn btn-pine" type="submit">Find an agent</button>
@@ -567,6 +568,15 @@
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      <!-- WHAT IS AN AI AGENT -->
+      <section style="padding-top: 8px;">
+        <div class="wrap">
+          <div class="section-head"><h2>What is an AI agent?</h2></div>
+          <p style="color: var(--muted); max-width: 760px;">An AI agent is software that does real work for your business — answering customers, booking appointments, screening CVs, writing captions and following up on leads. Instead of hiring staff for every repetitive job, companies hire AI agents for customer service, sales, marketing and admin, and pay per task instead of per month.</p>
+          <p style="color: var(--muted); max-width: 760px;">AI agents for small business work the same way as for large teams: pick the agent built for your kind of business, try one real task for $1, and only continue when you like the result. No technical skills needed, no contract, no subscription.</p>
         </div>
       </section>
 
@@ -763,6 +773,18 @@
               <summary>Which companies can use this?</summary>
               <p>Any company, any size — from a two-person shop with a weekend support queue to a large team clearing a hiring backlog. Post one task to try it; there's no contract and no subscription.</p>
             </details>
+            <details>
+              <summary>How much does it cost to hire an AI agent?</summary>
+              <p>One task costs $1. Task packs bring it down — 10 tasks for $9 and 50 tasks for $45. A full custom AI agent built for your business is a one-time $700. There is no subscription and no hourly billing.</p>
+            </details>
+            <details>
+              <summary>Can a small business hire an AI agent?</summary>
+              <p>Yes. AI agents for small business work exactly like they do for large teams: pick the agent for your kind of business, describe one task in plain words, and pay $1 to try it. No technical skills, no contract, no setup fees.</p>
+            </details>
+            <details>
+              <summary>Should I hire an AI agent or build one?</summary>
+              <p>Hiring means picking a ready agent for a single task — $1, done and delivered by email. Building means your own custom AI agent, set up with your products, prices and tone of voice, working for your business every day for a one-time $700. Most companies start with a $1 task and move to a full build once they see the result.</p>
+            </details>
           </div>
         </div>
       </section>
@@ -891,97 +913,97 @@
 
       /* ---------------- Agents ---------------- */
       var AGENTS = [
-        { id: "support", name: "Sana", title: "Customer Support Agent", cat: "Support", icon: "headset", tile: "#eaf5d6", accent: "#14b8a6",
+        { id: "support", img: "assets/agents/support.jpg", alt: "AI customer service agent \u2014 Sana", name: "Sana", title: "Customer Support Agent", cat: "Support", icon: "headset", tile: "#eaf5d6", accent: "#14b8a6",
           blurb: "Answers customer emails and chats in your brand voice — refunds, delivery questions, complaints — and escalates anything tricky to a human.",
           skills: ["Email replies", "Live chat", "Refunds"] },
-        { id: "hiring", name: "HireMate", title: "Hiring & Recruiting Agent", cat: "Hiring", icon: "users", tile: "#fdeeda", accent: "#f59e0b",
+        { id: "hiring", img: "assets/agents/hiring.jpg", alt: "AI hiring agent \u2014 HireMate", name: "HireMate", title: "Hiring & Recruiting Agent", cat: "Hiring", icon: "users", tile: "#fdeeda", accent: "#f59e0b",
           blurb: "Screens CVs against your role, scores and ranks candidates with reasons, and drafts interview invites for the shortlist.",
           skills: ["CV screening", "Shortlisting", "Interview invites"] },
-        { id: "sales", name: "PitchBot", title: "Sales & Lead Agent", cat: "Sales", icon: "chart", tile: "#e2eefc", accent: "#0ea5e9",
+        { id: "sales", img: "assets/agents/sales.jpg", alt: "AI sales agent \u2014 PitchBot", name: "PitchBot", title: "Sales & Lead Agent", cat: "Sales", icon: "chart", tile: "#e2eefc", accent: "#0ea5e9",
           blurb: "Researches prospects, writes personalised outreach emails and polite follow-ups that sound like your best salesperson wrote them.",
           skills: ["Lead research", "Cold emails", "Follow-ups"] },
-        { id: "social", name: "CaptionPro", title: "Social Media Agent", cat: "Content", icon: "pen", tile: "#fbe7f1", accent: "#f43f5e",
+        { id: "social", img: "assets/agents/social.jpg", alt: "AI social media agent \u2014 CaptionPro", name: "CaptionPro", title: "Social Media Agent", cat: "Content", icon: "pen", tile: "#fbe7f1", accent: "#f43f5e",
           blurb: "Turns one product or idea into scroll-stopping captions, hooks and hashtag sets for Instagram, Facebook, TikTok and LinkedIn.",
           skills: ["Captions", "Hashtags", "Content ideas"] },
-        { id: "video", name: "ClipSmith", title: "Video Editing Agent", cat: "Video", icon: "video", tile: "#e6f0e4", accent: "#ff6b57",
+        { id: "video", img: "assets/agents/video.jpg", alt: "AI video editing agent \u2014 ClipSmith", name: "ClipSmith", title: "Video Editing Agent", cat: "Video", icon: "video", tile: "#e6f0e4", accent: "#ff6b57",
           blurb: "Cuts raw footage into Shorts and Reels with captions, hooks and clean pacing — ready to post, no watermarks.",
           skills: ["Shorts & Reels", "Captions", "Hooks"] },
-        { id: "data", name: "DataDesk", title: "Data Entry Agent", cat: "Data", icon: "grid", tile: "#ece7fb", accent: "#8b5cf6",
+        { id: "data", img: "assets/agents/data.jpg", alt: "AI data entry agent \u2014 DataDesk", name: "DataDesk", title: "Data Entry Agent", cat: "Data", icon: "grid", tile: "#ece7fb", accent: "#8b5cf6",
           blurb: "Cleans messy spreadsheets, copies data between tools, and builds tidy lists from web research — accurately and fast.",
           skills: ["Spreadsheets", "Cleanup", "Web research"] },
-        { id: "research", name: "Insight", title: "Research Agent", cat: "Research", icon: "search", tile: "#e0f4f1", accent: "#6366f1",
+        { id: "research", img: "assets/agents/research.jpg", alt: "AI research agent \u2014 Insight", name: "Insight", title: "Research Agent", cat: "Research", icon: "search", tile: "#e0f4f1", accent: "#6366f1",
           blurb: "Produces short, sourced briefs: competitor scans, market snapshots and summaries your team can act on the same day.",
           skills: ["Market briefs", "Competitor scans", "Summaries"] },
-        { id: "writing", name: "WordSmith", title: "Content Writing Agent", cat: "Content", icon: "doc", tile: "#fdf3d8", accent: "#84cc16",
+        { id: "writing", img: "assets/agents/writing.jpg", alt: "AI content writing agent \u2014 WordSmith", name: "WordSmith", title: "Content Writing Agent", cat: "Content", icon: "doc", tile: "#fdf3d8", accent: "#84cc16",
           blurb: "Writes product descriptions, blog posts and ad copy that reads human, matches your tone and is ready to publish.",
           skills: ["Product copy", "Blog posts", "Ad copy"] },
-        { id: "ecommerce", name: "ShopSage", title: "E-commerce Agent", cat: "E-commerce", icon: "cart", tile: "#e0f2fe", accent: "#0284c7",
+        { id: "ecommerce", img: "assets/agents/ecommerce.jpg", alt: "AI agent for e-commerce \u2014 ShopSage", name: "ShopSage", title: "E-commerce Agent", cat: "E-commerce", icon: "cart", tile: "#e0f2fe", accent: "#0284c7",
           blurb: "Runs your online store's busywork — order updates, abandoned-cart follow-ups, product questions and review replies.",
           skills: ["Order updates", "Cart follow-ups", "Review replies"] },
-        { id: "restaurant", name: "TableTalk", title: "Restaurant & Cafe Agent", cat: "Restaurants", icon: "utensils", tile: "#fef3c7", accent: "#d97706",
+        { id: "restaurant", img: "assets/agents/restaurant.jpg", alt: "AI agent for restaurants \u2014 TableTalk", name: "TableTalk", title: "Restaurant & Cafe Agent", cat: "Restaurants", icon: "utensils", tile: "#fef3c7", accent: "#d97706",
           blurb: "Takes table bookings, answers menu and opening-hours questions, and follows up with happy diners for reviews.",
           skills: ["Table bookings", "Menu questions", "Review follow-ups"] },
-        { id: "realestate", name: "KeyFinder", title: "Real Estate Agent", cat: "Real Estate", icon: "home", tile: "#dbeafe", accent: "#2563eb",
+        { id: "realestate", img: "assets/agents/realestate.jpg", alt: "AI agent for real estate \u2014 KeyFinder", name: "KeyFinder", title: "Real Estate Agent", cat: "Real Estate", icon: "home", tile: "#dbeafe", accent: "#2563eb",
           blurb: "Qualifies property enquiries, books viewings, and writes listing descriptions that make homes stand out.",
           skills: ["Lead screening", "Viewing bookings", "Listing copy"] },
-        { id: "clinic", name: "CareDesk", title: "Clinic & Healthcare Agent", cat: "Healthcare", icon: "pulse", tile: "#ffe4e6", accent: "#e11d48",
+        { id: "clinic", img: "assets/agents/clinic.jpg", alt: "AI agent for clinics \u2014 CareDesk", name: "CareDesk", title: "Clinic & Healthcare Agent", cat: "Healthcare", icon: "pulse", tile: "#ffe4e6", accent: "#e11d48",
           blurb: "Books appointments, sends reminders, answers patient questions and handles intake forms — no front-desk overload.",
           skills: ["Appointments", "Reminders", "Intake forms"] },
-        { id: "gym", name: "FitFlow", title: "Gym & Fitness Agent", cat: "Fitness", icon: "dumbbell", tile: "#dcfce7", accent: "#16a34a",
+        { id: "gym", img: "assets/agents/gym.jpg", alt: "AI agent for gyms \u2014 FitFlow", name: "FitFlow", title: "Gym & Fitness Agent", cat: "Fitness", icon: "dumbbell", tile: "#dcfce7", accent: "#16a34a",
           blurb: "Signs up new members, books classes, answers membership questions and nudges lapsed members back.",
           skills: ["Class bookings", "Memberships", "Win-back nudges"] },
-        { id: "salon", name: "GlowBook", title: "Salon & Beauty Agent", cat: "Beauty", icon: "scissors", tile: "#fce7f3", accent: "#db2777",
+        { id: "salon", img: "assets/agents/salon.jpg", alt: "AI agent for salons \u2014 GlowBook", name: "GlowBook", title: "Salon & Beauty Agent", cat: "Beauty", icon: "scissors", tile: "#fce7f3", accent: "#db2777",
           blurb: "Books appointments, confirms stylists, sends reminders and suggests treatments clients will love.",
           skills: ["Appointments", "Reminders", "Treatment ideas"] },
-        { id: "education", name: "TutorMate", title: "Education & Tutoring Agent", cat: "Education", icon: "book", tile: "#ede9fe", accent: "#7c3aed",
+        { id: "education", img: "assets/agents/education.jpg", alt: "AI tutoring agent \u2014 TutorMate", name: "TutorMate", title: "Education & Tutoring Agent", cat: "Education", icon: "book", tile: "#ede9fe", accent: "#7c3aed",
           blurb: "Answers course questions, schedules trial lessons, follows up with parents and keeps students on track.",
           skills: ["Trial lessons", "Parent follow-ups", "Course Q&A"] },
-        { id: "legal", name: "LexAssist", title: "Legal Assistant Agent", cat: "Legal", icon: "scale", tile: "#e2e8f0", accent: "#475569",
+        { id: "legal", img: "assets/agents/legal.jpg", alt: "AI legal assistant agent \u2014 LexAssist", name: "LexAssist", title: "Legal Assistant Agent", cat: "Legal", icon: "scale", tile: "#e2e8f0", accent: "#475569",
           blurb: "Screens new client enquiries, books consultations, drafts intake summaries and chases documents.",
           skills: ["Client screening", "Consult bookings", "Intake summaries"] },
-        { id: "finance", name: "Ledgerly", title: "Finance & Accounting Agent", cat: "Finance", icon: "calculator", tile: "#ccfbf1", accent: "#0f766e",
+        { id: "finance", img: "assets/agents/finance.jpg", alt: "AI accounting agent \u2014 Ledgerly", name: "Ledgerly", title: "Finance & Accounting Agent", cat: "Finance", icon: "calculator", tile: "#ccfbf1", accent: "#0f766e",
           blurb: "Chases unpaid invoices, reconciles records, prepares simple reports and reminds clients about deadlines.",
           skills: ["Invoice chasing", "Reports", "Deadline reminders"] },
-        { id: "travel", name: "StaySmart", title: "Hotel & Travel Agent", cat: "Travel", icon: "plane", tile: "#cffafe", accent: "#0891b2",
+        { id: "travel", img: "assets/agents/travel.jpg", alt: "AI agent for hotels and travel \u2014 StaySmart", name: "StaySmart", title: "Hotel & Travel Agent", cat: "Travel", icon: "plane", tile: "#cffafe", accent: "#0891b2",
           blurb: "Answers booking questions, handles check-in details, suggests rooms and follows up after every stay.",
           skills: ["Booking help", "Check-in details", "Guest follow-ups"] },
-        { id: "automotive", name: "MotorMate", title: "Automotive Agent", cat: "Automotive", icon: "car", tile: "#fee2e2", accent: "#dc2626",
+        { id: "automotive", img: "assets/agents/automotive.jpg", alt: "AI automotive agent \u2014 MotorMate", name: "MotorMate", title: "Automotive Agent", cat: "Automotive", icon: "car", tile: "#fee2e2", accent: "#dc2626",
           blurb: "Books services and test drives, answers parts and pricing questions, and reminds owners about check-ups.",
           skills: ["Service bookings", "Test drives", "Service reminders"] },
-        { id: "logistics", name: "RouteReady", title: "Logistics & Delivery Agent", cat: "Logistics", icon: "truck", tile: "#fef3c7", accent: "#b45309",
+        { id: "logistics", img: "assets/agents/logistics.jpg", alt: "AI logistics agent \u2014 RouteReady", name: "RouteReady", title: "Logistics & Delivery Agent", cat: "Logistics", icon: "truck", tile: "#fef3c7", accent: "#b45309",
           blurb: "Gives customers live delivery updates, reschedules drop-offs and sorts out failed deliveries fast.",
           skills: ["Tracking updates", "Rescheduling", "Delivery issues"] },
-        { id: "saas", name: "LaunchPad", title: "SaaS & Startup Agent", cat: "SaaS", icon: "rocket", tile: "#e0e7ff", accent: "#4f46e5",
+        { id: "saas", img: "assets/agents/saas.jpg", alt: "AI agent for SaaS startups \u2014 LaunchPad", name: "LaunchPad", title: "SaaS & Startup Agent", cat: "SaaS", icon: "rocket", tile: "#e0e7ff", accent: "#4f46e5",
           blurb: "Onboards new users, answers product questions, collects feedback and turns trials into paying customers.",
           skills: ["User onboarding", "Trial follow-ups", "Feedback"] },
-        { id: "marketing", name: "BrandBoost", title: "Marketing Agency Agent", cat: "Marketing", icon: "megaphone", tile: "#ffedd5", accent: "#ea580c",
+        { id: "marketing", img: "assets/agents/marketing.jpg", alt: "AI marketing agent \u2014 BrandBoost", name: "BrandBoost", title: "Marketing Agency Agent", cat: "Marketing", icon: "megaphone", tile: "#ffedd5", accent: "#ea580c",
           blurb: "Drafts client reports, chases approvals, schedules campaigns and keeps every account organised.",
           skills: ["Client reports", "Approvals", "Campaign admin"] },
-        { id: "construction", name: "SiteSync", title: "Construction Agent", cat: "Construction", icon: "hardhat", tile: "#fef9c3", accent: "#ca8a04",
+        { id: "construction", img: "assets/agents/construction.jpg", alt: "AI agent for construction \u2014 SiteSync", name: "SiteSync", title: "Construction Agent", cat: "Construction", icon: "hardhat", tile: "#fef9c3", accent: "#ca8a04",
           blurb: "Qualifies project enquiries, books site visits, chases quotes and keeps clients updated on progress.",
           skills: ["Quote follow-ups", "Site visits", "Progress updates"] },
-        { id: "manufacturing", name: "FactoryFlow", title: "Manufacturing Agent", cat: "Manufacturing", icon: "factory", tile: "#f1f5f9", accent: "#64748b",
+        { id: "manufacturing", img: "assets/agents/manufacturing.jpg", alt: "AI manufacturing agent \u2014 FactoryFlow", name: "FactoryFlow", title: "Manufacturing Agent", cat: "Manufacturing", icon: "factory", tile: "#f1f5f9", accent: "#64748b",
           blurb: "Handles order enquiries, tracks production status, chases suppliers and updates distributors.",
           skills: ["Order tracking", "Supplier follow-ups", "Stock updates"] },
-        { id: "pharmacy", name: "MediMate", title: "Pharmacy Agent", cat: "Pharmacy", icon: "pill", tile: "#d1fae5", accent: "#059669",
+        { id: "pharmacy", img: "assets/agents/pharmacy.jpg", alt: "AI agent for pharmacies \u2014 MediMate", name: "MediMate", title: "Pharmacy Agent", cat: "Pharmacy", icon: "pill", tile: "#d1fae5", accent: "#059669",
           blurb: "Takes prescription refill requests, reminds customers about medicines and answers opening-hours questions.",
           skills: ["Refill requests", "Medicine reminders", "Store Q&A"] },
-        { id: "nonprofit", name: "CauseCrew", title: "Nonprofit Agent", cat: "Nonprofit", icon: "heart", tile: "#fce7f3", accent: "#be185d",
+        { id: "nonprofit", img: "assets/agents/nonprofit.jpg", alt: "AI agent for nonprofits \u2014 CauseCrew", name: "CauseCrew", title: "Nonprofit Agent", cat: "Nonprofit", icon: "heart", tile: "#fce7f3", accent: "#be185d",
           blurb: "Thanks donors, answers volunteer questions, follows up on campaigns and keeps supporters in the loop.",
           skills: ["Donor replies", "Volunteers", "Campaign updates"] },
-        { id: "events", name: "EventEase", title: "Event Planning Agent", cat: "Events", icon: "calendar", tile: "#f3e8ff", accent: "#9333ea",
+        { id: "events", img: "assets/agents/events.jpg", alt: "AI event planning agent \u2014 EventEase", name: "EventEase", title: "Event Planning Agent", cat: "Events", icon: "calendar", tile: "#f3e8ff", accent: "#9333ea",
           blurb: "Takes event enquiries, manages guest lists, sends reminders and follows up with every attendee.",
           skills: ["Guest lists", "RSVP follow-ups", "Vendor coordination"] },
-        { id: "consulting", name: "SoloScale", title: "Freelancer & Consultant Agent", cat: "Consulting", icon: "briefcase", tile: "#ccfbf1", accent: "#0d9488",
+        { id: "consulting", img: "assets/agents/consulting.jpg", alt: "AI agent for consultants \u2014 SoloScale", name: "SoloScale", title: "Freelancer & Consultant Agent", cat: "Consulting", icon: "briefcase", tile: "#ccfbf1", accent: "#0d9488",
           blurb: "Answers client enquiries, sends quotes and invoices, books calls and follows up on proposals.",
           skills: ["Quotes", "Invoices", "Call bookings"] },
-        { id: "petcare", name: "PawPal", title: "Pet Care Agent", cat: "Pet Care", icon: "paw", tile: "#ffedd5", accent: "#d97706",
+        { id: "petcare", img: "assets/agents/petcare.jpg", alt: "AI agent for pet care \u2014 PawPal", name: "PawPal", title: "Pet Care Agent", cat: "Pet Care", icon: "paw", tile: "#ffedd5", accent: "#d97706",
           blurb: "Books grooming and boarding, answers care questions and reminds owners about vaccinations.",
           skills: ["Grooming bookings", "Boarding", "Vaccine reminders"] },
-        { id: "homeservices", name: "HomeHero", title: "Home Services Agent", cat: "Home Services", icon: "wrench", tile: "#ecfccb", accent: "#65a30d",
+        { id: "homeservices", img: "assets/agents/homeservices.jpg", alt: "AI agent for home services \u2014 HomeHero", name: "HomeHero", title: "Home Services Agent", cat: "Home Services", icon: "wrench", tile: "#ecfccb", accent: "#65a30d",
           blurb: "Takes repair and cleaning bookings, gives quotes, confirms visits and follows up after every job.",
           skills: ["Job bookings", "Quotes", "Visit confirmations"] },
-        { id: "fashion", name: "StyleStack", title: "Fashion & Boutique Agent", cat: "Fashion", icon: "shirt", tile: "#fae8ff", accent: "#c026d3",
+        { id: "fashion", img: "assets/agents/fashion.jpg", alt: "AI agent for fashion boutiques \u2014 StyleStack", name: "StyleStack", title: "Fashion & Boutique Agent", cat: "Fashion", icon: "shirt", tile: "#fae8ff", accent: "#c026d3",
           blurb: "Answers size and stock questions, suggests outfits, follows up on orders and turns browsers into buyers.",
           skills: ["Size & stock Q&A", "Style suggestions", "Order follow-ups"] },
       ];
@@ -1046,6 +1068,7 @@
         }
         grid.innerHTML = list.map(function (a) {
           return '<article class="agent-card" style="--accent:' + a.accent + '">' +
+            (a.img ? '<img class="agent-img" src="' + a.img + '" alt="' + a.alt + '" loading="lazy" onerror="this.remove()">' : "") +
             '<div class="agent-top"><div class="agent-ico" style="--tile:' + a.tile + '">' + icon(a.icon) + "</div>" +
             '<div><h3>' + a.name + '</h3><div class="agent-cat">' + a.title + "</div></div></div>" +
             '<p class="agent-blurb">' + a.blurb + "</p>" +
