@@ -9,24 +9,24 @@
     <title>AI Agents for Business | NAN Agents — Hire an AI Agent from $1</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <style>
       :root {
-        --bg: #faf7ee;
+        --bg: #ffffff;
         --surface: #ffffff;
-        --surface-2: #f3efe1;
-        --ink: #12211a;
-        --muted: #5c6d62;
-        --line: #e2dcc8;
-        --pine: #0b5b3e;
-        --pine-deep: #073d29;
+        --surface-2: #f1f5f9;
+        --ink: #0a1628;
+        --muted: #52657d;
+        --line: #e2e8f0;
+        --pine: #0f766e;
+        --pine-deep: #0a1628;
         --pine-ink: #ffffff;
         --navy: #0a1628;
         --teal: #14b8a6;
         --teal-deep: #0f766e;
-        --lime: #a8d95a;
-        --lime-soft: #edf6da;
-        --amber: #dd9426;
+        --lime: #f59e0b;
+        --lime-soft: #f0fdfa;
+        --amber: #d97706;
         --danger: #b3372c;
         --c-teal: #0f766e;
         --c-coral: #d9482f;
@@ -36,20 +36,20 @@
         --c-rose: #be123c;
         --c-lime: #4d7c0f;
         --c-indigo: #4338ca;
-        --shadow: 0 10px 30px rgba(18, 33, 26, 0.10);
-        --radius: 14px;
+        --shadow: 0 1px 2px rgba(10, 22, 40, 0.05), 0 10px 28px rgba(10, 22, 40, 0.09);
+        --radius: 16px;
         color-scheme: light;
       }
       @media (prefers-color-scheme: dark) {
         :root {
-          --bg: #0b120d;
-          --surface: #131b15;
-          --surface-2: #1a241c;
-          --ink: #edf3ec;
-          --muted: #9db3a4;
-          --line: #27332a;
-          --pine: #2f9e6e;
-          --pine-deep: #0b5b3e;
+          --bg: #070d18;
+          --surface: #0d1b2e;
+          --surface-2: #13233a;
+          --ink: #e8eef7;
+          --muted: #94a3b8;
+          --line: #1e3a52;
+          --pine: #2dd4bf;
+          --pine-deep: #0a1628;
           --pine-ink: #ffffff;
           --c-teal: #2dd4bf;
           --c-coral: #fb8b6f;
@@ -59,7 +59,7 @@
           --c-rose: #fb7185;
           --c-lime: #a3e635;
           --c-indigo: #818cf8;
-          --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+          --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 12px 32px rgba(0, 0, 0, 0.5);
           color-scheme: dark;
         }
       }
@@ -72,12 +72,12 @@
         margin: 0;
         background: var(--bg);
         color: var(--ink);
-        font-family: "Public Sans", system-ui, -apple-system, sans-serif;
+        font-family: "Inter", system-ui, -apple-system, sans-serif;
         font-size: 16px;
         line-height: 1.55;
         -webkit-font-smoothing: antialiased;
       }
-      h1, h2, h3, .display { font-family: "Bricolage Grotesque", "Public Sans", sans-serif; line-height: 1.12; margin: 0; }
+      h1, h2, h3, .display { font-family: "Sora", "Inter", sans-serif; line-height: 1.12; margin: 0; }
       p { margin: 0; }
       a { color: var(--pine); }
       button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]), textarea { min-height: 2.25rem; }
@@ -88,7 +88,7 @@
       .section-head { max-width: 640px; margin-bottom: 28px; }
       .section-head::before {
         content: ""; display: block; width: 46px; height: 5px; border-radius: 99px; margin-bottom: 14px;
-        background: linear-gradient(90deg, var(--teal), var(--amber), #f43f5e);
+        background: linear-gradient(90deg, var(--teal), #0ea5e9);
       }
       .section-head h2 { font-size: clamp(1.7rem, 3.4vw, 2.3rem); font-weight: 800; letter-spacing: -0.01em; }
       .section-head p { color: var(--muted); margin-top: 10px; font-size: 1.02rem; }
@@ -97,13 +97,14 @@
       .nav {
         position: sticky; top: 0; z-index: 40;
         background: color-mix(in srgb, var(--bg) 88%, transparent);
-        backdrop-filter: blur(10px);
+        backdrop-filter: blur(12px);
         border-bottom: 1px solid var(--line);
+        box-shadow: 0 1px 0 rgba(10, 22, 40, 0.03), 0 10px 28px rgba(10, 22, 40, 0.05);
       }
       .nav-inner { display: flex; align-items: center; gap: 22px; min-height: 60px; }
       .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); flex: none; }
       .brand-mark { display: block; flex: none; border-radius: 9px; }
-      .brand-name { font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; font-size: 1.12rem; letter-spacing: -0.01em; line-height: 1.1; white-space: nowrap; }
+      .brand-name { font-family: "Sora", sans-serif; font-weight: 800; font-size: 1.12rem; letter-spacing: -0.01em; line-height: 1.1; white-space: nowrap; }
       .nav-links { display: flex; gap: 4px; margin-left: auto; flex-wrap: wrap; }
       .nav-links a {
         color: var(--ink); text-decoration: none; font-weight: 600; font-size: 0.95rem;
@@ -117,10 +118,12 @@
         transition: transform 0.12s ease, background 0.12s ease;
       }
       .btn:active { transform: scale(0.98); }
-      .btn-pine { background: linear-gradient(135deg, #0d9488, var(--teal-deep)); color: var(--pine-ink); box-shadow: 0 4px 14px rgba(13, 148, 136, 0.28); }
+      .btn:hover { transform: translateY(-1px); }
+      .btn-pine { background: linear-gradient(135deg, #14b8a6, var(--teal-deep)); color: var(--pine-ink); box-shadow: 0 6px 18px rgba(13, 148, 136, 0.32); }
+      .btn-pine:hover { box-shadow: 0 10px 24px rgba(13, 148, 136, 0.38); }
       .btn-pine:hover { background: linear-gradient(135deg, #0f766e, #115e59); }
-      .btn-lime { background: linear-gradient(135deg, #bce67e, var(--lime)); color: #17300f; }
-      .btn-lime:hover { background: linear-gradient(135deg, #a8d95a, #97cc45); }
+      .btn-lime { background: linear-gradient(135deg, #fbbf24, #f59e0b); color: #1c1005; box-shadow: 0 6px 18px rgba(245, 158, 11, 0.30); }
+      .btn-lime:hover { background: linear-gradient(135deg, #f59e0b, #d97706); }
       .btn-ghost { background: transparent; color: var(--ink); border: 1.5px solid var(--line); }
       .btn-ghost:hover { border-color: var(--pine); color: var(--pine); }
       .btn-sm { padding: 8px 14px; font-size: 0.92rem; border-radius: 9px; }
@@ -128,19 +131,12 @@
 
       /* ---------- Hero ---------- */
       .hero {
-        padding: 48px 0 8px;
+        padding: 64px 0 44px;
+        color: #f1f5f9;
         background:
-          radial-gradient(560px 300px at 88% 0%, rgba(245, 158, 11, 0.14), transparent 65%),
-          radial-gradient(520px 320px at 6% 12%, rgba(244, 63, 94, 0.07), transparent 65%),
-          linear-gradient(140deg, rgba(20, 184, 166, 0.16) 0%, rgba(20, 184, 166, 0.04) 42%, rgba(245, 158, 11, 0.10) 100%);
-      }
-      @media (prefers-color-scheme: dark) {
-        .hero {
-          background:
-            radial-gradient(560px 300px at 88% 0%, rgba(245, 158, 11, 0.09), transparent 65%),
-            radial-gradient(520px 320px at 6% 12%, rgba(244, 63, 94, 0.05), transparent 65%),
-            linear-gradient(140deg, rgba(20, 184, 166, 0.13) 0%, rgba(20, 184, 166, 0.03) 42%, rgba(10, 22, 40, 0.35) 100%);
-        }
+          radial-gradient(640px 340px at 88% -10%, rgba(20, 184, 166, 0.28), transparent 65%),
+          radial-gradient(560px 320px at 4% 8%, rgba(14, 165, 233, 0.16), transparent 65%),
+          linear-gradient(155deg, #0a1628 0%, #0c2140 52%, #0b2b33 100%);
       }
       .hero-grid { display: grid; grid-template-columns: 1.02fr 0.98fr; gap: 36px; align-items: center; }
       .hero h1 { font-size: clamp(2.1rem, 5vw, 3.35rem); font-weight: 800; letter-spacing: -0.015em; }
@@ -175,6 +171,23 @@
       .hero-points li { list-style: none; display: flex; gap: 8px; align-items: center; font-weight: 600; font-size: 0.95rem; }
       .hero-points ul { display: contents; }
       .tick { color: var(--pine); font-weight: 800; }
+      /* --- hero on navy: light text, glass chips & stats --- */
+      .hero h1 { color: #ffffff; }
+      .hero .sub { color: #c3d0e0; }
+      .hero .quick span { color: #94a3b8; }
+      .hero .chip-btn { background: rgba(255, 255, 255, 0.08); border-color: rgba(255, 255, 255, 0.20); color: #e2e8f0; }
+      .hero .chip-btn:hover { border-color: var(--teal); color: #5eead4; }
+      .hero .quick .chip-btn:nth-of-type(1),
+      .hero .quick .chip-btn:nth-of-type(2),
+      .hero .quick .chip-btn:nth-of-type(3),
+      .hero .quick .chip-btn:nth-of-type(4) { background: rgba(255, 255, 255, 0.08); border-color: rgba(255, 255, 255, 0.20); }
+      .hero-points li { color: #e2e8f0; }
+      .hero .tick { color: #2dd4bf; }
+      .hero .searchbar { border-color: rgba(255, 255, 255, 0.16); box-shadow: 0 18px 44px rgba(0, 0, 0, 0.35); }
+      .hero-img { border-color: rgba(255, 255, 255, 0.18); box-shadow: 0 24px 56px rgba(0, 0, 0, 0.4); }
+      .hero .stats .stat { background: rgba(255, 255, 255, 0.06); border-color: rgba(255, 255, 255, 0.14); }
+      .hero .stats .stat b { color: #2dd4bf; }
+      .hero .stats .stat span { color: #c3d0e0; }
 
       /* ---------- Marquee ---------- */
       .marquee-zone { padding: 30px 0 6px; }
@@ -184,7 +197,7 @@
       .marquee:hover .marquee-track { animation-play-state: paused; }
       @keyframes scrollx { to { transform: translateX(-50%); } }
       @media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; flex-wrap: wrap; width: auto; justify-content: center; } }
-      .wordmark { font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: 1.35rem; color: var(--muted); white-space: nowrap; opacity: 0.85; }
+      .wordmark { font-family: "Sora", sans-serif; font-weight: 700; font-size: 1.35rem; color: var(--muted); white-space: nowrap; opacity: 0.85; }
       .wordmark:nth-child(5n+1) { color: var(--c-teal); }
       .wordmark:nth-child(5n+2) { color: var(--c-coral); }
       .wordmark:nth-child(5n+3) { color: var(--c-violet); }
@@ -194,7 +207,7 @@
       /* ---------- Stats ---------- */
       .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 34px; }
       .stat { background: var(--surface); border: 1.5px solid var(--line); border-radius: var(--radius); padding: 18px; }
-      .stat b { display: block; font-family: "Bricolage Grotesque", sans-serif; font-size: 1.5rem; font-weight: 800; color: var(--pine); }
+      .stat b { display: block; font-family: "Sora", sans-serif; font-size: 1.5rem; font-weight: 800; color: var(--pine); }
       .stat:nth-child(1) b { color: var(--c-teal); }
       .stat:nth-child(2) b { color: var(--c-sky); }
       .stat:nth-child(3) b { color: var(--c-violet); }
@@ -239,7 +252,7 @@
       .agent-meta { display: flex; align-items: center; gap: 14px; font-size: 0.88rem; color: var(--muted); font-weight: 600; }
       .stars { color: var(--amber); letter-spacing: 1px; }
       .agent-foot { display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--line); padding-top: 14px; margin-top: 2px; }
-      .price b { font-family: "Bricolage Grotesque", sans-serif; font-size: 1.45rem; font-weight: 800; }
+      .price b { font-family: "Sora", sans-serif; font-size: 1.45rem; font-weight: 800; }
       .price span { color: var(--muted); font-size: 0.88rem; font-weight: 600; }
       .online-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #35b558; margin-right: 5px; }
       .empty-note { grid-column: 1 / -1; text-align: center; color: var(--muted); padding: 30px 10px; font-weight: 600; }
@@ -278,7 +291,7 @@
       .score-row .bar { flex: 1; height: 9px; background: var(--surface-2); border-radius: 99px; overflow: hidden; }
       .score-row .bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--teal), #0284c7); border-radius: 99px; }
       .score-row .val { width: 34px; text-align: right; }
-      .verdict { margin-top: 10px; font-weight: 800; font-family: "Bricolage Grotesque", sans-serif; font-size: 1.05rem; }
+      .verdict { margin-top: 10px; font-weight: 800; font-family: "Sora", sans-serif; font-size: 1.05rem; }
       .demo-cta { margin-top: 14px; display: none; }
       .demo-cta.on { display: block; }
 
@@ -288,7 +301,7 @@
       .co-top { display: flex; gap: 12px; align-items: center; margin-bottom: 6px; }
       .co-tile {
         width: 48px; height: 48px; flex: none; border-radius: 11px; display: grid; place-items: center;
-        font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; font-size: 1.25rem;
+        font-family: "Sora", sans-serif; font-weight: 800; font-size: 1.25rem;
         background: var(--pine); color: #fff;
       }
       .board-grid .co-card:nth-child(6n+1) .co-tile { background: #0d9488; }
@@ -307,13 +320,10 @@
       .steps-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
       .step-card { background: var(--surface); border: 1.5px solid var(--line); border-radius: var(--radius); padding: 22px; }
       .step-num {
-        width: 42px; height: 42px; border-radius: 50%; background: var(--lime); color: #17300f;
-        display: grid; place-items: center; font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; font-size: 1.15rem; margin-bottom: 14px;
+        width: 42px; height: 42px; border-radius: 50%; background: var(--navy); color: #fff;
+        display: grid; place-items: center; font-family: "Sora", sans-serif; font-weight: 800; font-size: 1.15rem; margin-bottom: 14px;
+        box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.28);
       }
-      .steps-grid .step-card:nth-child(1) .step-num { background: #0d9488; color: #fff; }
-      .steps-grid .step-card:nth-child(2) .step-num { background: #f59e0b; color: #2a1a00; }
-      .steps-grid .step-card:nth-child(3) .step-num { background: #e11d48; color: #fff; }
-      .steps-grid .step-card:nth-child(4) .step-num { background: #0284c7; color: #fff; }
       .step-card h3 { font-size: 1.12rem; font-weight: 700; margin-bottom: 7px; }
       .step-card p { color: var(--muted); font-size: 0.95rem; }
 
@@ -322,13 +332,13 @@
       .price-card { background: var(--surface); border: 1.5px solid var(--line); border-radius: var(--radius); padding: 24px; display: flex; flex-direction: column; gap: 10px; }
       .price-card.featured { border-color: var(--teal-deep); border-width: 2px; box-shadow: 0 12px 32px rgba(13, 148, 136, 0.16); }
       .price-card h3 { font-size: 1.1rem; font-weight: 700; }
-      .price-card .amount { font-family: "Bricolage Grotesque", sans-serif; font-size: 2.2rem; font-weight: 800; }
-      .price-card .amount span { font-size: 1rem; color: var(--muted); font-weight: 600; font-family: "Public Sans", sans-serif; }
+      .price-card .amount { font-family: "Sora", sans-serif; font-size: 2.2rem; font-weight: 800; }
+      .price-card .amount span { font-size: 1rem; color: var(--muted); font-weight: 600; font-family: "Inter", sans-serif; }
       .price-card ul { margin: 4px 0 12px; padding: 0; display: flex; flex-direction: column; gap: 7px; }
       .price-card li { list-style: none; font-size: 0.94rem; color: var(--muted); display: flex; gap: 8px; }
       .price-card li::before { content: "✓"; color: var(--pine); font-weight: 800; }
       .price-card .btn { margin-top: auto; }
-      .save-tag { align-self: flex-start; background: var(--lime); color: #17300f; font-weight: 800; font-size: 0.8rem; padding: 3px 10px; border-radius: 999px; }
+      .save-tag { align-self: flex-start; background: var(--teal); color: #fff; font-weight: 800; font-size: 0.8rem; padding: 3px 10px; border-radius: 999px; }
 
       /* ---------- FAQ ---------- */
       .faq { max-width: 760px; }
@@ -336,9 +346,9 @@
       summary { padding: 15px 18px; font-weight: 700; cursor: pointer; min-height: 48px; display: flex; align-items: center; }
       details p { padding: 0 18px 16px; color: var(--muted); font-size: 0.96rem; }
 
-      footer { border-top: 1px solid var(--line); padding: 30px 0 40px; margin-top: 10px; }
-      .foot { display: flex; flex-wrap: wrap; gap: 10px 26px; align-items: center; justify-content: space-between; color: var(--muted); font-size: 0.92rem; }
-      .foot b { color: var(--ink); font-family: "Bricolage Grotesque", sans-serif; }
+      footer { background: var(--navy); padding: 34px 0 42px; margin-top: 10px; }
+      .foot { display: flex; flex-wrap: wrap; gap: 10px 26px; align-items: center; justify-content: space-between; color: #94a3b8; font-size: 0.92rem; }
+      .foot b { color: #ffffff; font-family: "Sora", sans-serif; }
 
       /* ---------- Modal ---------- */
       .overlay {
@@ -373,11 +383,11 @@
       .ref-chip { display: inline-block; background: var(--surface-2); border-radius: 8px; padding: 6px 14px; font-weight: 800; margin: 12px 0; letter-spacing: 0.04em; }
       .success-actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 8px; }
       .send-panel { background: var(--surface-2); border: 1.5px solid var(--teal-deep); border-radius: 12px; padding: 16px; margin: 6px 0 14px; text-align: left; }
-      .send-panel h4 { font-family: "Bricolage Grotesque", sans-serif; font-size: 1.08rem; font-weight: 800; margin: 0 0 6px; }
+      .send-panel h4 { font-family: "Sora", sans-serif; font-size: 1.08rem; font-weight: 800; margin: 0 0 6px; }
       .send-panel p { font-size: 0.93rem; color: var(--muted); margin-bottom: 12px; }
       .send-panel .btn { width: 100%; }
       .pay-panel { background: var(--lime-soft); border: 1.5px solid var(--line); border-radius: 12px; padding: 16px; margin: 6px 0 14px; text-align: left; }
-      .pay-panel h4 { font-family: "Bricolage Grotesque", sans-serif; font-size: 1.08rem; font-weight: 800; margin: 0 0 6px; }
+      .pay-panel h4 { font-family: "Sora", sans-serif; font-size: 1.08rem; font-weight: 800; margin: 0 0 6px; }
       .pay-panel p { font-size: 0.93rem; }
       .pay-link-placeholder {
         margin-top: 12px; border: 2px dashed var(--amber); border-radius: 10px; padding: 12px 14px;
@@ -431,7 +441,14 @@
         .finder-ctas .btn { width: 100%; }
       }
 
-      /* ---------- Responsive ---------- */
+      /* ---------- Responsive ---------- */      /* ---------- Premium polish: hover lift on cards ---------- */
+      .agent-card, .co-card, .step-card, .trust-item, .price-card { transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease; }
+      .agent-card:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--accent, var(--teal)) 55%, var(--line)); box-shadow: 0 18px 40px rgba(10, 22, 40, 0.14); }
+      .co-card:hover, .step-card:hover, .trust-item:hover { transform: translateY(-3px); box-shadow: 0 16px 36px rgba(10, 22, 40, 0.12); }
+      .price-card:hover { transform: translateY(-3px); box-shadow: 0 16px 36px rgba(10, 22, 40, 0.12); }
+      .price-card.featured:hover { box-shadow: 0 18px 40px rgba(13, 148, 136, 0.22); }
+
+
       @media (max-width: 900px) {
         .hero-grid { grid-template-columns: 1fr; }
         .demo-body { grid-template-columns: 1fr; }
@@ -504,7 +521,7 @@
           <div class="stats">
             <div class="stat"><b>$1 flat</b><span>per task — no hourly billing, no surprises</span></div>
             <div class="stat"><b>$1 via Payoneer</b><span>pay through a payment request link to start your task</span></div>
-            <div class="stat"><b>8 specialists</b><span>support, hiring, sales, content &amp; more</span></div>
+            <div class="stat"><b>31 specialists</b><span>support, hiring, sales, content &amp; more</span></div>
             <div class="stat"><b>1 free revision</b><span>included with every single task</span></div>
           </div>
         </div>
@@ -558,7 +575,7 @@
         <div class="wrap">
           <div class="section-head">
             <h2>Find your agent</h2>
-            <p>Describe what you need in your own words — like you'd tell a colleague — and we'll instantly match you with the best of our 8 specialist agents.</p>
+            <p>Describe what you need in your own words — like you'd tell a colleague — and we'll instantly match you with the best of our 31 specialist agents.</p>
           </div>
           <div class="finder-card">
             <form id="finderForm">
@@ -843,7 +860,30 @@
         video: '<rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10.5l5-3v9l-5-3"/>',
         grid: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10M15 10v10"/>',
         search: '<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>',
-        doc: '<path d="M6 3h8l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14 3v4h4M9 12h6M9 16h6"/>'
+        doc: '<path d="M6 3h8l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14 3v4h4M9 12h6M9 16h6"/>',
+        cart: '<circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M3 4h2l2.4 11h10.2l2-8H7"/>',
+        utensils: '<path d="M6 3v6a3 3 0 0 0 6 0V3"/><path d="M9 12v9"/><path d="M17 3c-2.5 1-3 4-3 6v4h3v8"/>',
+        home: '<path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/>',
+        pulse: '<path d="M12 20s-7-4.5-7-9.5A3.5 3.5 0 0 1 12 8a3.5 3.5 0 0 1 7 2.5c0 5-7 9.5-7 9.5z"/><path d="M7.5 12h2.5l1.5-2.5 2 4 1.5-1.5h1.5"/>',
+        dumbbell: '<path d="M6.5 6.5v11M17.5 6.5v11M6.5 12h11"/><path d="M3.5 9.5v5M20.5 9.5v5"/>',
+        scissors: '<circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><path d="M8.2 7.6L20 19M8.2 16.4L20 5"/>',
+        book: '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>',
+        scale: '<path d="M12 3v18M8 21h8"/><path d="M5 7h14"/><path d="M7 7l-2.5 6a2.8 2.8 0 0 0 5 0L7 7zM17 7l-2.5 6a2.8 2.8 0 0 0 5 0L17 7z"/>',
+        calculator: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/>',
+        plane: '<path d="M21 3L3 10.5l7 2.5M21 3l-7 18-4-7.5M21 3L10 13"/>',
+        car: '<path d="M5 16l1.2-4.2A2 2 0 0 1 8.1 10h7.8a2 2 0 0 1 1.9 1.4L19 16"/><rect x="3" y="16" width="18" height="4" rx="1"/><circle cx="7.5" cy="20" r="1.5"/><circle cx="16.5" cy="20" r="1.5"/>',
+        truck: '<path d="M2 7h11v9H2zM13 10h4l3 3v3h-7"/><circle cx="6.5" cy="18" r="1.6"/><circle cx="16.5" cy="18" r="1.6"/>',
+        rocket: '<path d="M12 15c-1.5-1-2-2.5-2-5 0-4 2-7 2-7s2 3 2 7c0 2.5-.5 4-2 5z"/><circle cx="12" cy="9" r="1.6"/><path d="M10 14.5L8 17.5M14 14.5l2 3M12 15.5V20"/>',
+        megaphone: '<path d="M3 11v3l4 1 2 5h2l-1-5 8 3V6L6 10H3z"/><path d="M18 9a3 3 0 0 1 0 6"/>',
+        hardhat: '<path d="M5 16v-2a7 7 0 0 1 14 0v2"/><path d="M3 16h18v2H3z"/><path d="M12 7v3"/>',
+        factory: '<path d="M3 21V9l5 3V9l5 3V5h4v16H3z"/><path d="M7 17h.01M12 17h.01"/>',
+        pill: '<path d="M10.5 20.5L3.5 13.5a5 5 0 0 1 7-7l7 7a5 5 0 0 1-7 7z"/><path d="M8.5 8.5l7 7"/>',
+        heart: '<path d="M12 20s-7-4.5-7-9.5A3.5 3.5 0 0 1 12 8a3.5 3.5 0 0 1 7 2.5c0 5-7 9.5-7 9.5z"/>',
+        calendar: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+        briefcase: '<rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/>',
+        paw: '<circle cx="8" cy="9" r="1.6"/><circle cx="12" cy="7.5" r="1.6"/><circle cx="16" cy="9" r="1.6"/><path d="M12 12c-2.5 0-5 2-5 4.5 0 1.7 1.3 2.5 2.5 2.5 1 0 1.7-.6 2.5-.6s1.5.6 2.5.6c1.2 0 2.5-.8 2.5-2.5 0-2.5-2.5-4.5-5-4.5z"/>',
+        wrench: '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>',
+        shirt: '<path d="M8 4L3 7l2 3 2-1v13h10V9l2 1 2-3-5-3a3 3 0 0 1-8 0z"/>'
       };
       function icon(name) {
         return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICONS[name] + "</svg>";
@@ -874,7 +914,76 @@
           skills: ["Market briefs", "Competitor scans", "Summaries"] },
         { id: "writing", name: "WordSmith", title: "Content Writing Agent", cat: "Content", icon: "doc", tile: "#fdf3d8", accent: "#84cc16",
           blurb: "Writes product descriptions, blog posts and ad copy that reads human, matches your tone and is ready to publish.",
-          skills: ["Product copy", "Blog posts", "Ad copy"] }
+          skills: ["Product copy", "Blog posts", "Ad copy"] },
+        { id: "ecommerce", name: "ShopSage", title: "E-commerce Agent", cat: "E-commerce", icon: "cart", tile: "#e0f2fe", accent: "#0284c7",
+          blurb: "Runs your online store's busywork — order updates, abandoned-cart follow-ups, product questions and review replies.",
+          skills: ["Order updates", "Cart follow-ups", "Review replies"] },
+        { id: "restaurant", name: "TableTalk", title: "Restaurant & Cafe Agent", cat: "Restaurants", icon: "utensils", tile: "#fef3c7", accent: "#d97706",
+          blurb: "Takes table bookings, answers menu and opening-hours questions, and follows up with happy diners for reviews.",
+          skills: ["Table bookings", "Menu questions", "Review follow-ups"] },
+        { id: "realestate", name: "KeyFinder", title: "Real Estate Agent", cat: "Real Estate", icon: "home", tile: "#dbeafe", accent: "#2563eb",
+          blurb: "Qualifies property enquiries, books viewings, and writes listing descriptions that make homes stand out.",
+          skills: ["Lead screening", "Viewing bookings", "Listing copy"] },
+        { id: "clinic", name: "CareDesk", title: "Clinic & Healthcare Agent", cat: "Healthcare", icon: "pulse", tile: "#ffe4e6", accent: "#e11d48",
+          blurb: "Books appointments, sends reminders, answers patient questions and handles intake forms — no front-desk overload.",
+          skills: ["Appointments", "Reminders", "Intake forms"] },
+        { id: "gym", name: "FitFlow", title: "Gym & Fitness Agent", cat: "Fitness", icon: "dumbbell", tile: "#dcfce7", accent: "#16a34a",
+          blurb: "Signs up new members, books classes, answers membership questions and nudges lapsed members back.",
+          skills: ["Class bookings", "Memberships", "Win-back nudges"] },
+        { id: "salon", name: "GlowBook", title: "Salon & Beauty Agent", cat: "Beauty", icon: "scissors", tile: "#fce7f3", accent: "#db2777",
+          blurb: "Books appointments, confirms stylists, sends reminders and suggests treatments clients will love.",
+          skills: ["Appointments", "Reminders", "Treatment ideas"] },
+        { id: "education", name: "TutorMate", title: "Education & Tutoring Agent", cat: "Education", icon: "book", tile: "#ede9fe", accent: "#7c3aed",
+          blurb: "Answers course questions, schedules trial lessons, follows up with parents and keeps students on track.",
+          skills: ["Trial lessons", "Parent follow-ups", "Course Q&A"] },
+        { id: "legal", name: "LexAssist", title: "Legal Assistant Agent", cat: "Legal", icon: "scale", tile: "#e2e8f0", accent: "#475569",
+          blurb: "Screens new client enquiries, books consultations, drafts intake summaries and chases documents.",
+          skills: ["Client screening", "Consult bookings", "Intake summaries"] },
+        { id: "finance", name: "Ledgerly", title: "Finance & Accounting Agent", cat: "Finance", icon: "calculator", tile: "#ccfbf1", accent: "#0f766e",
+          blurb: "Chases unpaid invoices, reconciles records, prepares simple reports and reminds clients about deadlines.",
+          skills: ["Invoice chasing", "Reports", "Deadline reminders"] },
+        { id: "travel", name: "StaySmart", title: "Hotel & Travel Agent", cat: "Travel", icon: "plane", tile: "#cffafe", accent: "#0891b2",
+          blurb: "Answers booking questions, handles check-in details, suggests rooms and follows up after every stay.",
+          skills: ["Booking help", "Check-in details", "Guest follow-ups"] },
+        { id: "automotive", name: "MotorMate", title: "Automotive Agent", cat: "Automotive", icon: "car", tile: "#fee2e2", accent: "#dc2626",
+          blurb: "Books services and test drives, answers parts and pricing questions, and reminds owners about check-ups.",
+          skills: ["Service bookings", "Test drives", "Service reminders"] },
+        { id: "logistics", name: "RouteReady", title: "Logistics & Delivery Agent", cat: "Logistics", icon: "truck", tile: "#fef3c7", accent: "#b45309",
+          blurb: "Gives customers live delivery updates, reschedules drop-offs and sorts out failed deliveries fast.",
+          skills: ["Tracking updates", "Rescheduling", "Delivery issues"] },
+        { id: "saas", name: "LaunchPad", title: "SaaS & Startup Agent", cat: "SaaS", icon: "rocket", tile: "#e0e7ff", accent: "#4f46e5",
+          blurb: "Onboards new users, answers product questions, collects feedback and turns trials into paying customers.",
+          skills: ["User onboarding", "Trial follow-ups", "Feedback"] },
+        { id: "marketing", name: "BrandBoost", title: "Marketing Agency Agent", cat: "Marketing", icon: "megaphone", tile: "#ffedd5", accent: "#ea580c",
+          blurb: "Drafts client reports, chases approvals, schedules campaigns and keeps every account organised.",
+          skills: ["Client reports", "Approvals", "Campaign admin"] },
+        { id: "construction", name: "SiteSync", title: "Construction Agent", cat: "Construction", icon: "hardhat", tile: "#fef9c3", accent: "#ca8a04",
+          blurb: "Qualifies project enquiries, books site visits, chases quotes and keeps clients updated on progress.",
+          skills: ["Quote follow-ups", "Site visits", "Progress updates"] },
+        { id: "manufacturing", name: "FactoryFlow", title: "Manufacturing Agent", cat: "Manufacturing", icon: "factory", tile: "#f1f5f9", accent: "#64748b",
+          blurb: "Handles order enquiries, tracks production status, chases suppliers and updates distributors.",
+          skills: ["Order tracking", "Supplier follow-ups", "Stock updates"] },
+        { id: "pharmacy", name: "MediMate", title: "Pharmacy Agent", cat: "Pharmacy", icon: "pill", tile: "#d1fae5", accent: "#059669",
+          blurb: "Takes prescription refill requests, reminds customers about medicines and answers opening-hours questions.",
+          skills: ["Refill requests", "Medicine reminders", "Store Q&A"] },
+        { id: "nonprofit", name: "CauseCrew", title: "Nonprofit Agent", cat: "Nonprofit", icon: "heart", tile: "#fce7f3", accent: "#be185d",
+          blurb: "Thanks donors, answers volunteer questions, follows up on campaigns and keeps supporters in the loop.",
+          skills: ["Donor replies", "Volunteers", "Campaign updates"] },
+        { id: "events", name: "EventEase", title: "Event Planning Agent", cat: "Events", icon: "calendar", tile: "#f3e8ff", accent: "#9333ea",
+          blurb: "Takes event enquiries, manages guest lists, sends reminders and follows up with every attendee.",
+          skills: ["Guest lists", "RSVP follow-ups", "Vendor coordination"] },
+        { id: "consulting", name: "SoloScale", title: "Freelancer & Consultant Agent", cat: "Consulting", icon: "briefcase", tile: "#ccfbf1", accent: "#0d9488",
+          blurb: "Answers client enquiries, sends quotes and invoices, books calls and follows up on proposals.",
+          skills: ["Quotes", "Invoices", "Call bookings"] },
+        { id: "petcare", name: "PawPal", title: "Pet Care Agent", cat: "Pet Care", icon: "paw", tile: "#ffedd5", accent: "#d97706",
+          blurb: "Books grooming and boarding, answers care questions and reminds owners about vaccinations.",
+          skills: ["Grooming bookings", "Boarding", "Vaccine reminders"] },
+        { id: "homeservices", name: "HomeHero", title: "Home Services Agent", cat: "Home Services", icon: "wrench", tile: "#ecfccb", accent: "#65a30d",
+          blurb: "Takes repair and cleaning bookings, gives quotes, confirms visits and follows up after every job.",
+          skills: ["Job bookings", "Quotes", "Visit confirmations"] },
+        { id: "fashion", name: "StyleStack", title: "Fashion & Boutique Agent", cat: "Fashion", icon: "shirt", tile: "#fae8ff", accent: "#c026d3",
+          blurb: "Answers size and stock questions, suggests outfits, follows up on orders and turns browsers into buyers.",
+          skills: ["Size & stock Q&A", "Style suggestions", "Order follow-ups"] },
       ];
       function agentById(id) { for (var i = 0; i < AGENTS.length; i++) if (AGENTS[i].id === id) return AGENTS[i]; return AGENTS[0]; }
 
@@ -889,7 +998,30 @@
         "Content": { c: "#e11d48", ink: "#ffffff" },
         "Video": { c: "#e14b32", ink: "#ffffff" },
         "Data": { c: "#7c3aed", ink: "#ffffff" },
-        "Research": { c: "#4f46e5", ink: "#ffffff" }
+        "Research": { c: "#4f46e5", ink: "#ffffff" },
+        "E-commerce": { c: "#0284c7", ink: "#ffffff" },
+        "Restaurants": { c: "#d97706", ink: "#ffffff" },
+        "Real Estate": { c: "#2563eb", ink: "#ffffff" },
+        "Healthcare": { c: "#e11d48", ink: "#ffffff" },
+        "Fitness": { c: "#16a34a", ink: "#ffffff" },
+        "Beauty": { c: "#db2777", ink: "#ffffff" },
+        "Education": { c: "#7c3aed", ink: "#ffffff" },
+        "Legal": { c: "#475569", ink: "#ffffff" },
+        "Finance": { c: "#0f766e", ink: "#ffffff" },
+        "Travel": { c: "#0891b2", ink: "#ffffff" },
+        "Automotive": { c: "#dc2626", ink: "#ffffff" },
+        "Logistics": { c: "#b45309", ink: "#ffffff" },
+        "SaaS": { c: "#4f46e5", ink: "#ffffff" },
+        "Marketing": { c: "#ea580c", ink: "#ffffff" },
+        "Construction": { c: "#ca8a04", ink: "#2a1a00" },
+        "Manufacturing": { c: "#64748b", ink: "#ffffff" },
+        "Pharmacy": { c: "#059669", ink: "#ffffff" },
+        "Nonprofit": { c: "#be185d", ink: "#ffffff" },
+        "Events": { c: "#9333ea", ink: "#ffffff" },
+        "Consulting": { c: "#0d9488", ink: "#ffffff" },
+        "Pet Care": { c: "#d97706", ink: "#ffffff" },
+        "Home Services": { c: "#65a30d", ink: "#ffffff" },
+        "Fashion": { c: "#c026d3", ink: "#ffffff" }
       };
       function renderFilters() {
         var cats = ["All"]; AGENTS.forEach(function (a) { if (cats.indexOf(a.cat) < 0) cats.push(a.cat); });
@@ -1230,7 +1362,30 @@
         video: ["video", "videos", "reel", "reels", "shorts", "youtube", "edit", "editing", "footage", "clip", "clips", "thumbnail"],
         data: ["data", "spreadsheet", "spreadsheets", "excel", "sheet", "sheets", "entry", "clean", "cleanup", "dedupe", "list of", "lists", "copy data", "database"],
         research: ["research", "competitor", "competitors", "market", "brief", "summary", "summarise", "summarize", "report", "insight", "insights", "analysis", "analyse", "analyze", "study"],
-        writing: ["write", "writing", "writer", "blog", "article", "articles", "copy", "description", "descriptions", "newsletter", "product copy", "content writing", "seo"]
+        writing: ["write", "writing", "writer", "blog", "article", "articles", "copy", "description", "descriptions", "newsletter", "product copy", "content writing", "seo"],
+        ecommerce: ["shop", "store", "online store", "ecommerce", "e-commerce", "shopify", "order", "orders", "cart", "abandoned cart", "product question", "products", "checkout", "delivery status", "review"],
+        restaurant: ["restaurant", "cafe", "coffee", "menu", "table", "booking a table", "reservation", "reservations", "diner", "food order", "takeaway", "opening hours"],
+        realestate: ["property", "properties", "house", "apartment", "real estate", "viewing", "viewings", "listing", "listings", "rent", "buy a house", "estate agent", "landlord", "tenant"],
+        clinic: ["clinic", "doctor", "patient", "patients", "appointment", "appointments", "healthcare", "health", "dental", "dentist", "medical", "physio", "therapy"],
+        gym: ["gym", "fitness", "class", "classes", "membership", "member", "members", "workout", "trainer", "yoga", "pilates", "join the gym"],
+        salon: ["salon", "beauty", "hair", "haircut", "nails", "spa", "barber", "stylist", "facial", "makeup", "salon booking"],
+        education: ["school", "course", "courses", "tutor", "tutoring", "student", "students", "lesson", "lessons", "teacher", "parent", "parents", "enrol", "enroll", "exam"],
+        legal: ["law", "lawyer", "legal", "solicitor", "attorney", "contract", "consultation", "client intake", "case"],
+        finance: ["invoice", "invoices", "accounting", "finance", "bookkeeping", "tax", "payment reminder", "overdue", "reconcile", "accounts"],
+        travel: ["hotel", "hotels", "travel", "booking", "bookings", "room", "rooms", "stay", "guest", "guests", "check-in", "check in", "flight", "holiday"],
+        automotive: ["car", "garage", "mechanic", "service", "servicing", "test drive", "vehicle", "auto", "repair shop", "mot", "parts"],
+        logistics: ["delivery", "deliveries", "shipping", "shipment", "tracking", "courier", "parcel", "logistics", "warehouse", "drop-off", "freight"],
+        saas: ["saas", "software", "app", "startup", "onboarding", "trial", "users", "product", "subscription", "churn", "activation"],
+        marketing: ["agency", "marketing", "campaign", "campaigns", "client report", "clients", "ad account", "ads", "seo report", "brand"],
+        construction: ["construction", "builder", "builders", "contractor", "renovation", "site visit", "quote", "quotes", "project", "plumbing", "electrician", "roofing"],
+        manufacturing: ["manufacturing", "factory", "production", "supplier", "suppliers", "distributor", "stock", "inventory", "order status", "wholesale"],
+        pharmacy: ["pharmacy", "prescription", "refill", "medicine", "medicines", "chemist", "drugstore", "pharmacist"],
+        nonprofit: ["nonprofit", "charity", "donor", "donors", "donation", "volunteer", "volunteers", "fundraising", "ngo"],
+        events: ["event", "events", "wedding", "party", "conference", "guest list", "rsvp", "venue", "planner", "birthday"],
+        consulting: ["freelancer", "consultant", "consulting", "proposal", "proposals", "quote", "invoice", "client call", "coaching"],
+        petcare: ["pet", "pets", "dog", "cat", "grooming", "boarding", "vet", "veterinary", "kennel", "pet care"],
+        homeservices: ["plumber", "plumbing", "cleaning", "cleaner", "repair", "repairs", "handyman", "electrician", "home service", "house cleaning", "pest control"],
+        fashion: ["fashion", "boutique", "clothing", "dress", "outfit", "size", "sizes", "stock", "wardrobe", "style", "styling", "shoes"]
       };
       var FINDER_WHY = {
         support: "Sana answers customer emails and chats in your brand voice — refunds, delivery questions, complaints — and escalates anything tricky to a human instead of guessing.",
@@ -1240,7 +1395,31 @@
         video: "ClipSmith cuts raw footage into Shorts and Reels with captions, hooks and clean pacing — ready to post, no watermarks.",
         data: "DataDesk cleans messy spreadsheets, copies data between tools and builds tidy lists from web research — accurately and fast.",
         research: "Insight produces short, sourced briefs — competitor scans, market snapshots and summaries your team can act on the same day.",
-        writing: "WordSmith writes product descriptions, blog posts and ad copy that reads human, matches your tone and is ready to publish."
+        writing: "WordSmith writes product descriptions, blog posts and ad copy that reads human, matches your tone and is ready to publish.",
+        ecommerce: "ShopSage runs your online store's busywork — order updates, abandoned-cart follow-ups, product questions and review replies.",
+        restaurant: "TableTalk takes table bookings, answers menu and opening-hours questions, and follows up with happy diners for reviews.",
+        realestate: "KeyFinder qualifies property enquiries, books viewings, and writes listing descriptions that make homes stand out.",
+        clinic: "CareDesk books appointments, sends reminders, answers patient questions and handles intake forms — no front-desk overload.",
+        gym: "FitFlow signs up new members, books classes, answers membership questions and nudges lapsed members back.",
+        salon: "GlowBook books appointments, confirms stylists, sends reminders and suggests treatments clients will love.",
+        education: "TutorMate answers course questions, schedules trial lessons, follows up with parents and keeps students on track.",
+        legal: "LexAssist screens new client enquiries, books consultations, drafts intake summaries and chases documents.",
+        finance: "Ledgerly chases unpaid invoices, reconciles records, prepares simple reports and reminds clients about deadlines.",
+        travel: "StaySmart answers booking questions, handles check-in details, suggests rooms and follows up after every stay.",
+        automotive: "MotorMate books services and test drives, answers parts and pricing questions, and reminds owners about check-ups.",
+        logistics: "RouteReady gives customers live delivery updates, reschedules drop-offs and sorts out failed deliveries fast.",
+        saas: "LaunchPad onboards new users, answers product questions, collects feedback and turns trials into paying customers.",
+        marketing: "BrandBoost drafts client reports, chases approvals, schedules campaigns and keeps every account organised.",
+        construction: "SiteSync qualifies project enquiries, books site visits, chases quotes and keeps clients updated on progress.",
+        manufacturing: "FactoryFlow handles order enquiries, tracks production status, chases suppliers and updates distributors.",
+        pharmacy: "MediMate takes prescription refill requests, reminds customers about medicines and answers opening-hours questions.",
+        nonprofit: "CauseCrew thanks donors, answers volunteer questions, follows up on campaigns and keeps supporters in the loop.",
+        events: "EventEase takes event enquiries, manages guest lists, sends reminders and follows up with every attendee.",
+        consulting: "SoloScale answers client enquiries, sends quotes and invoices, books calls and follows up on proposals.",
+        petcare: "PawPal books grooming and boarding, answers care questions and reminds owners about vaccinations.",
+        homeservices: "HomeHero takes repair and cleaning bookings, gives quotes, confirms visits and follows up after every job.",
+        fashion: "StyleStack answers size and stock questions, suggests outfits, follows up on orders and turns browsers into buyers."
+
       };
       var finderInput = $("#finderInput"), finderResult = $("#finderResult");
       var FINDER_PLACEHOLDER = '<p class="finder-placeholder">Your best-matching agent will appear here as you type — with why it fits, and how to try it for $1 or watch it work free.</p>';
